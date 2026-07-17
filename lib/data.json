@@ -9,7 +9,7 @@
       "contact": "Contacto"
     },
     "hero": {
-      "title": "Soluciones digitales para emprendedores",
+      "title": "Desarrollo de soluciones digitales para emprendedores",
       "subtitle": "Transformamos ideas en aplicaciones web elegantes y funcionales",
       "cta": "Contáctanos"
     },
@@ -19,29 +19,76 @@
       "plans": [
         {
           "id": "plan1",
-          "name": "Plan Básico",
-          "description": "Muestra tus trabajos, tus testimonios, ofrece tus servicios y productos. recolecta los datos necesarios desde el formulario de contacto y la app los envia a un numero whatsapp para su pronta atención. concentra tus redes sociales y tu informacion de contacto en un solo sitio y lleva tu emprendimiento al siguiente nivel.",
+          "name": "Plan Starter",
+          "description": "Ideal para emprendedores, profesionales independientes y pequeños negocios que necesitan una presencia profesional en Internet sin complicaciones.",
           "features": [
-            "Servicio en la Nube.",
-            "Soporte directo 24/7",
-            "Diseño responsive",
-            "Formulario de contacto básico",
-            "SEO básico"
+            "Hosting en la nube administrado",
+            "Dominio personalizado (si el cliente ya dispone de uno)",
+            "Certificado SSL (HTTPS)",
+            "Diseño 100% responsive",
+            "Diseño moderno y personalizado",
+            "Hasta 5 secciones (Inicio, Nosotros, Servicios, Contacto, etc.)",
+            "Formulario de contacto",
+            "Integración con WhatsApp",
+            "Integración con redes sociales",
+            "SEO básico",
+            "Optimización de velocidad",
+            "Actualizaciones de seguridad",
+            "Respaldos automáticos",
+            "Soporte técnico 24/7"
           ],
-          "price": "$29.990 x Mes" 
+          "price": "$39.990" 
         },
         {
           "id": "plan2",
-          "name": "Plan Profesional",
-          "description": "Para empresas que buscan destacarse",
+          "name": "Plan Bussiness",
+          "description": "Pensado para empresas que buscan captar más clientes, mejorar su presencia digital y mantener su sitio siempre actualizado.",
           "features": [
-            "Sitio web de hasta 10 páginas",
-            "Diseño premium personalizado",
-            "Integración con CMS",
-            "SEO avanzado",
-            "Mantenimiento mensual"
+          "Hasta 20 páginas o secciones",
+          "Blog o sección de noticias",
+          "Panel de administración para editar contenido",
+          "SEO avanzado",
+          "Optimización avanzada de rendimiento",
+          "Formularios personalizados",
+          "Google Maps integrado",
+          "Google Analytics y Search Console",
+          "Galerías de imágenes y videos",
+          "Calendario o sistema de reservas básico",
+          "Formularios enviados por correo y WhatsApp",
+          "Respaldos diarios",
+          "Mejoras continuas y actualizaciones",
+          "Soporte prioritario 24/7"
+        ],
+          "price": "$85.000"
+        },
+        {
+          "id": "plan3",
+          "name": "Plan Enterprise",
+          "description": "La solución completa para empresas que necesitan una plataforma escalable, automatización de procesos y desarrollo de software en la nube.",
+          "features": [
+            "Desarrollo de software a medida",
+            "Infraestructura cloud administrada",
+            "Sistema de usuarios, roles y permisos",
+            "Base de datos administrada",
+            "Dashboard y reportes personalizados",
+            "Gestión de productos, clientes e inventario",
+            "CRM o ERP personalizado",
+            "Comercio electrónico (E-commerce)",
+            "Sistemas de reservas o agendamiento",
+            "Integración con APIs de terceros",
+            "Automatizaciones e Inteligencia Artificial",
+            "Aplicaciones Web Progresivas (PWA)",
+            "Integración con WhatsApp Business",
+            "Integración con servicios de correo",
+            "Integración con pasarelas de pago",
+            "Monitoreo y seguridad avanzada",
+            "Respaldos automáticos diarios",
+            "Escalabilidad en la nube",
+            "Despliegues y actualizaciones continuas",
+            "Asesoría tecnológica permanente",
+            "Atención y soporte premium 24/7"
           ],
-          "price": "$XXX"
+          "price": "$180.000"
         }
       ]
     },
@@ -68,11 +115,11 @@
       "description": "Algunos de nuestros trabajos más recientes",
       "list": [
         {
-          "name": "E-commerce Modo Shop",
+          "name": "Web Vtuber",
           "description": "Tienda online completa con pasarela de pagos",
-          "technologies": ["Wordpress", "Flow", "MySQL"],
-          "image": "/lamarquezadecuricocl.jpg",
-          "link": "https://lamarquesacurico.cl/"
+          "technologies": ["Nextjs", "Tailwind", "MySQL"],
+          "image": "/lrg.jpg",
+          "link": "https://republicagamer.vercel.app/"
         },
         {
           "name": "App citas via Whatsapp",
@@ -82,21 +129,21 @@
           "link": "https://dileivi.vercel.app/"
         },
         {
-          "name": "Aplicación de Vlog para Tiktok",
-          "description": "App de seguimiento de ejercicios y nutrición",
+          "name": "Aplicación para venta de productos",
+          "description": "App de E-Commerce para venta de catalogo de productos",
           "technologies": ["Nextjs", "Tiktok", "Vlog"],
-          "image": "/memazos.jpg",
-          "link": "https://memazos.vercel.app"
+          "image": "/asuka.jpg",
+          "link": "https://asuka.cl"
         },
         {
-          "name": "Plataforma corporativa",
+          "name": "Plataforma corporativa Universitaria",
           "description": "Sistema LMS para cursos online",
           "technologies": ["Next.js", "MongoDB", "AWS"],
           "image": "/dri.jpg",
           "link": "https://rrii.med.uchile.cl/web/"
         },
         {
-          "name": "Plataforma corporativa",
+          "name": "Plataforma corporativa Municipal",
           "description": "Sistema LMS para cursos online",
           "technologies": ["Next.js", "MongoDB", "AWS"],
           "image": "/canete.jpg",
@@ -157,7 +204,7 @@
       "quickLinks": "Enlaces rápidos",
       "contact": "Contacto",
       "social": "Síguenos",
-      "copyright": "© 2025 DevNuxCode. Todos los derechos reservados."
+      "copyright": "© 2025 - 2026 DevNuxCode. Todos los derechos reservados."
     },
     "theme": {
       "light": "Claro",
@@ -176,51 +223,99 @@
   "en": {
     "navbar": {
       "home": "Home",
-      "products": "Products",
+      "products": "Plans",
       "technologies": "Technologies",
       "projects": "Projects",
       "clients": "Clients",
       "contact": "Contact"
     },
     "hero": {
-      "title": "Digital solutions for entrepreneurs",
-      "subtitle": "We transform ideas into elegant and functional web applications",
-      "cta": "Contact us"
+      "title": "Cloud Software & Web Development Solutions for Entrepreneurs",
+      "subtitle": "We transform ideas into elegant, scalable, and high-performance digital solutions.",
+      "cta": "Contact Us"
     },
     "products": {
       "title": "Our Plans",
-      "description": "We offer solutions tailored to your needs",
+      "description": "We offer subscription plans tailored to your business needs. Annual billing available.",
       "plans": [
         {
           "id": "plan1",
-          "name": "Basic Plan",
-          "description": "Ideal to start your online presence",
+          "name": "Starter Plan",
+          "description": "Perfect for entrepreneurs, freelancers, and small businesses looking for a professional online presence.",
           "features": [
-            "5-page website",
-            "Responsive design",
-            "Basic contact form",
-            "Basic SEO"
+            "Managed cloud hosting",
+            "Custom domain (if already owned by the client)",
+            "SSL Certificate (HTTPS)",
+            "100% responsive design",
+            "Modern custom design",
+            "Up to 5 pages (Home, About, Services, Contact, etc.)",
+            "Contact form",
+            "WhatsApp integration",
+            "Social media integration",
+            "Basic SEO",
+            "Performance optimization",
+            "Security updates",
+            "Automatic backups",
+            "24/7 technical support"
           ],
-          "price": "$XXX"
+          "price": "$39,990"
         },
         {
           "id": "plan2",
-          "name": "Professional Plan",
-          "description": "For businesses looking to stand out",
+          "name": "Business Plan",
+          "description": "Designed for businesses looking to attract more customers, strengthen their online presence, and keep their website up to date.",
           "features": [
-            "Up to 10-page website",
-            "Premium custom design",
-            "CMS integration",
+            "Up to 20 pages or sections",
+            "Blog or news section",
+            "Content management dashboard",
             "Advanced SEO",
-            "Monthly maintenance"
+            "Advanced performance optimization",
+            "Custom contact forms",
+            "Google Maps integration",
+            "Google Analytics & Search Console",
+            "Image and video galleries",
+            "Basic booking or reservation system",
+            "Forms delivered by email and WhatsApp",
+            "Daily backups",
+            "Continuous improvements and updates",
+            "Priority 24/7 support"
           ],
-          "price": "$XXX"
+          "price": "$85,000"
+        },
+        {
+          "id": "plan3",
+          "name": "Enterprise Plan",
+          "description": "A complete solution for companies that require scalable cloud software, business automation, and custom software development.",
+          "features": [
+            "Custom software development",
+            "Managed cloud infrastructure",
+            "User roles and permissions system",
+            "Managed database",
+            "Custom dashboards and reports",
+            "Product, customer, and inventory management",
+            "Custom CRM or ERP",
+            "E-commerce platform",
+            "Booking and scheduling systems",
+            "Third-party API integrations",
+            "Automation and Artificial Intelligence",
+            "Progressive Web Applications (PWA)",
+            "WhatsApp Business integration",
+            "Email service integration",
+            "Payment gateway integration",
+            "Advanced monitoring and security",
+            "Automatic daily backups",
+            "Cloud scalability",
+            "Continuous deployment and updates",
+            "Ongoing technology consulting",
+            "Premium 24/7 support"
+          ],
+          "price": "$180,000"
         }
       ]
     },
     "technologies": {
-      "title": "Technologies we use",
-      "description": "We develop with the most modern and efficient tools",
+      "title": "Technologies We Use",
+      "description": "We build modern, scalable, and efficient software using industry-leading technologies.",
       "categories": [
         {
           "name": "Frontend",
@@ -238,72 +333,91 @@
     },
     "projects": {
       "title": "Featured Projects",
-      "description": "Some of our most recent work",
+      "description": "A selection of our latest work.",
       "list": [
         {
-          "name": "ModaShop E-commerce",
-          "description": "Complete online store with payment gateway",
-          "technologies": ["Next.js", "Stripe", "MongoDB"],
-          "image": "https://images.pexels.com/photos/6567607/pexels-photo-6567607.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-          "link": "#"
+          "name": "VTuber Website",
+          "description": "Complete online store with payment gateway.",
+          "technologies": ["Next.js", "Tailwind", "MySQL"],
+          "image": "/lrg.jpg",
+          "link": "https://republicagamer.vercel.app/"
         },
         {
-          "name": "Administrative Dashboard",
-          "description": "Internal management system for startup",
-          "technologies": ["React", "Node.js", "PostgreSQL"],
-          "image": "https://images.pexels.com/photos/5899233/pexels-photo-5899233.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-          "link": "#"
+          "name": "WhatsApp Appointment App",
+          "description": "Appointment booking platform integrated with WhatsApp.",
+          "technologies": ["Next.js", "Tailwind", "WhatsApp"],
+          "image": "/dileivi.jpg",
+          "link": "https://dileivi.vercel.app/"
         },
         {
-          "name": "Fitness Application",
-          "description": "Exercise and nutrition tracking app",
-          "technologies": ["React Native", "Firebase", "Node.js"],
-          "image": "https://images.pexels.com/photos/3927392/pexels-photo-3927392.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-          "link": "#"
+          "name": "Product Sales Platform",
+          "description": "E-commerce application for online product catalogs.",
+          "technologies": ["Next.js", "TikTok", "Vlog"],
+          "image": "/asuka.jpg",
+          "link": "https://asuka.cl"
         },
         {
-          "name": "Educational Platform",
-          "description": "LMS system for online courses",
+          "name": "Corporate Platform",
+          "description": "Learning Management System (LMS) for online courses.",
           "technologies": ["Next.js", "MongoDB", "AWS"],
-          "image": "https://images.pexels.com/photos/4050315/pexels-photo-4050315.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-          "link": "#"
+          "image": "/dri.jpg",
+          "link": "https://rrii.med.uchile.cl/web/"
+        },
+        {
+          "name": "Tourism Platform",
+          "description": "Corporate tourism website.",
+          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "image": "/canete.jpg",
+          "link": "https://www.xn--caeteturistico-rnb.cl/"
+        },
+        {
+          "name": "Digital Products Platform",
+          "description": "Platform for selling digital products and services.",
+          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "image": "/understudios.jpg",
+          "link": "https://understudios.vercel.app/"
         }
       ]
     },
     "clients": {
       "title": "Our Clients",
-      "description": "Companies that trust us",
+      "description": "Businesses that trust us.",
       "testimonials": [
         {
           "name": "Carlos Rodriguez",
           "company": "Startup XYZ",
-          "text": "DevNuxCode transformed our idea into a functional web application in record time. Excellent service and quality.",
+          "text": "DevNuxCode transformed our idea into a fully functional web application in record time. Outstanding service and quality.",
           "image": "https://images.pexels.com/photos/3785079/pexels-photo-3785079.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
         },
         {
           "name": "Maria Gonzalez",
           "company": "ABC Company",
-          "text": "They exceeded our expectations. Now we have a professional website that perfectly represents our brand.",
+          "text": "They exceeded our expectations. We now have a professional website that perfectly represents our brand.",
           "image": "https://images.pexels.com/photos/3772615/pexels-photo-3772615.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
         },
         {
           "name": "Javier Mendez",
           "company": "TechSolutions",
-          "text": "The DevNuxCode team perfectly understood our needs and delivered a product that exceeded all our expectations.",
+          "text": "The DevNuxCode team fully understood our requirements and delivered a product that exceeded all expectations.",
           "image": "https://images.pexels.com/photos/7562313/pexels-photo-7562313.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
         }
       ]
     },
     "contact": {
       "title": "Contact Us",
-      "description": "We're ready to help you take the next step",
+      "description": "We're ready to help you take your business to the next level.",
       "form": {
-        "name": "Full name",
-        "phone": "Contact number",
-        "email": "Email",
-        "plan": "Plan of interest",
-        "planOptions": ["Select a plan", "Basic Plan", "Professional Plan"],
-        "submit": "Send message"
+        "name": "Full Name",
+        "phone": "Phone Number",
+        "email": "Email Address",
+        "plan": "Interested Plan",
+        "planOptions": [
+          "Select a plan",
+          "Starter Plan",
+          "Business Plan",
+          "Enterprise Plan"
+        ],
+        "submit": "Send Message"
       },
       "info": {
         "address": "Main Street #123, City",
@@ -312,11 +426,11 @@
       }
     },
     "footer": {
-      "about": "We are experts in web development for entrepreneurs, creating elegant and functional digital solutions.",
-      "quickLinks": "Quick links",
+      "about": "We specialize in cloud software and web development, delivering elegant, scalable, and high-performance digital solutions for businesses.",
+      "quickLinks": "Quick Links",
       "contact": "Contact",
-      "social": "Follow us",
-      "copyright": "© 2025 DevNuxCode. All rights reserved."
+      "social": "Follow Us",
+      "copyright": "© 2025 - 2026 DevNuxCode. All rights reserved."
     },
     "theme": {
       "light": "Light",
@@ -324,12 +438,13 @@
     },
     "language": {
       "en": "English",
-      "es": "Español"
+      "es": "Spanish"
     },
     "buttons": {
-      "backToTop": "Back to top",
-      "readMore": "Read more",
-      "viewProject": "View project"
+      "backToTop": "Back to Top",
+      "readMore": "Read More",
+      "viewProject": "View Project"
     }
   }
+
 }
