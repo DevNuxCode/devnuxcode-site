@@ -1,5 +1,6 @@
 import { BackToTop } from "@/components/back-to-top"
 import { ClientsSection } from "@/components/section-clients"
+import { DevelopmentsSection } from "@/components/section-developments"
 import { ContactSection } from "@/components/section-contact"
 import { Footer } from "@/components/footer"
 import { HeroSection } from "@/components/section-hero"
@@ -15,6 +16,7 @@ export default function Home() {
       <HeroSection />
       <ProductsSection />
       <TechnologiesSection />
+      <DevelopmentsSection />
       <ProjectsSection />
       <ClientsSection />
       <ContactSection />

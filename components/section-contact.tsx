@@ -4,10 +4,7 @@ import { useEffect, useState } from "react"
 import { useLanguage } from "@/hooks/use-language"
 import { 
   Card, 
-  CardContent, 
-  CardDescription, 
-  CardHeader, 
-  CardTitle 
+  CardContent 
 } from "@/components/ui/card"
 import { Label } from "@/components/ui/label"
 import { Input } from "@/components/ui/input"
@@ -19,7 +16,7 @@ import {
   SelectValue 
 } from "@/components/ui/select"
 import { Button } from "@/components/ui/button"
-import { motion } from "framer-motion"
+import { SectionHeading } from "@/components/section-heading"
 import { toast } from "sonner"
 
 export function ContactSection() {
@@ -31,13 +28,10 @@ export function ContactSection() {
   const [isFormValid, setIsFormValid] = useState(false)
 
   useEffect(() => {
-    // Check if there's a selected plan from localStorage
-    const selectedPlan = localStorage.getItem("selectedPlan")
-    if (selectedPlan) {
-      setPlan(selectedPlan)
-      // Clear the selected plan from localStorage
-      localStorage.removeItem("selectedPlan")
-    }
+    // Plan elegido desde la sección de planes
+    const onSelect = (e: Event) => setPlan((e as CustomEvent<string>).detail)
+    window.addEventListener("select-plan", onSelect)
+    return () => window.removeEventListener("select-plan", onSelect)
   }, [])
 
   useEffect(() => {
@@ -54,7 +48,7 @@ export function ContactSection() {
     e.preventDefault()
 
     if (!isFormValid) {
-      toast.error("Please fill in all fields")
+      toast.error(content.contact.form.error)
       return
     }
 
@@ -68,7 +62,7 @@ export function ContactSection() {
     }
 
     // Prepare the WhatsApp message
-    const message = `Nombre: ${name}%0ATeléfono: ${phone}%0AEmail: ${email}%0APlan: ${planName}`
+    const message = encodeURIComponent(`Nombre: ${name}\nTeléfono: ${phone}\nEmail: ${email}\nPlan: ${planName}`)
     const whatsappUrl = `https://wa.me/${content?.contact?.info?.phone.replace(/\+/g, '')}?text=${message}`
 
     // Open WhatsApp in a new tab
@@ -81,46 +75,18 @@ export function ContactSection() {
     setPlan("")
 
     // Show toast
-    toast.success("Message sent successfully")
+    toast.success(content.contact.form.success)
   }
 
   return (
-    <section id="contact" className="py-20 md:py-28 bg-background">
-      <div className="container px-4">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <motion.h2 
-            className="text-3xl md:text-4xl font-bold mb-4"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            {content?.contact?.title}
-          </motion.h2>
-          <motion.p 
-            className="text-muted-foreground text-lg"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-          >
-            {content?.contact?.description}
-          </motion.p>
-        </div>
+    <section id="contact" className="border-t py-20 md:py-28">
+      <div className="container">
+        <SectionHeading title={content.contact.title} description={content.contact.description} />
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-          >
+        <div className="grid md:grid-cols-2 gap-8">
+          <div>
             <Card className="h-full">
-              <CardHeader>
-                <CardTitle>{content?.contact?.title}</CardTitle>
-                <CardDescription>{content?.contact?.description}</CardDescription>
-              </CardHeader>
-              <CardContent>
+              <CardContent className="pt-6">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="space-y-2">
                     <Label htmlFor="name">{content?.contact?.form?.name}</Label>
@@ -184,16 +150,10 @@ export function ContactSection() {
                 </form>
               </CardContent>
             </Card>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.4 }}
-            className="flex items-center"
-          >
-            <div className="w-full h-[400px] rounded-xl overflow-hidden shadow-lg relative">
+          <div className="flex items-center">
+            <div className="w-full h-[400px] rounded-xl overflow-hidden border relative">
               <iframe 
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.3325395304414!2d-122.01116148469805!3d37.33463524513264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb59127ce078f%3A0x18e1c3ce7becf1b!2sApple%20Park!5e0!3m2!1sen!2sus!4v1623501891756!5m2!1sen!2sus" 
                 width="100%" 
@@ -205,7 +165,7 @@ export function ContactSection() {
                 title="DevNuxCode location"
               ></iframe>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

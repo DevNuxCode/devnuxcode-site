@@ -8,7 +8,16 @@ const config: Config = {
     './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    container: {
+      center: true,
+      padding: '1.25rem',
+      screens: { sm: '640px', md: '768px', lg: '1024px', xl: '1200px' },
+    },
     extend: {
+      fontFamily: {
+        sans: ['"Instrument Sans Variable"', 'system-ui', 'sans-serif'],
+        display: ['"Bricolage Grotesque Variable"', 'system-ui', 'sans-serif'],
+      },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
@@ -20,6 +29,7 @@ const config: Config = {
         sm: 'calc(var(--radius) - 4px)',
       },
       colors: {
+        flow: 'hsl(var(--flow))',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

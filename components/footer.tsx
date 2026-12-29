@@ -20,6 +20,7 @@ export function Footer() {
     { id: "home", name: content?.navbar?.home },
     { id: "products", name: content?.navbar?.products },
     { id: "technologies", name: content?.navbar?.technologies },
+    { id: "developments", name: content?.navbar?.developments },
     { id: "projects", name: content?.navbar?.projects },
     { id: "clients", name: content?.navbar?.clients },
     { id: "contact", name: content?.navbar?.contact },
@@ -43,7 +44,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="bg-muted/30 pt-16 pb-8">
+    <footer className="border-t bg-muted pt-16 pb-8">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Column 1 */}

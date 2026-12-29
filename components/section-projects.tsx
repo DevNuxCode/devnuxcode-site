@@ -1,81 +1,29 @@
 "use client"
 
 import { useLanguage } from "@/hooks/use-language"
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
-import { ExternalLink } from "lucide-react"
-import { motion } from "framer-motion"
+import { SectionHeading } from "@/components/section-heading"
 
 export function ProjectsSection() {
   const { content } = useLanguage()
 
   return (
-    <section id="projects" className="py-20 md:py-28 bg-background">
-      <div className="container px-4">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <motion.h2 
-            className="text-3xl md:text-4xl font-bold mb-4"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            {content?.projects?.title}
-          </motion.h2>
-          <motion.p 
-            className="text-muted-foreground text-lg"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-          >
-            {content?.projects?.description}
-          </motion.p>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-          {content?.projects?.list.map((project, index) => (
-            <motion.div
-              key={project.name}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: Math.min(index * 0.2, 0.6) }}
-            >
-              <Card className="overflow-hidden h-full group">
-                <div className="aspect-video overflow-hidden">
-                  <img 
-                    src={project.image} 
-                    alt={project.name} 
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <CardHeader>
-                  <CardTitle>{project.name}</CardTitle>
-                  <CardDescription>{project.description}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex flex-wrap gap-2">
-                    {project.technologies.map((tech, i) => (
-                      <Badge key={i} variant="outline">{tech}</Badge>
-                    ))}
-                  </div>
-                </CardContent>
-                <CardFooter>
-                  <Button 
-                    variant="outline" 
-                    asChild
-                    className="w-full group"
-                  >
-                    <a href={project.link} target="_blank" rel="noopener noreferrer">
-                      <span>{content?.buttons?.viewProject}</span>
-                      <ExternalLink size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
-                    </a>
-                  </Button>
-                </CardFooter>
-              </Card>
-            </motion.div>
+    <section id="projects" className="border-t py-20 md:py-28">
+      <div className="container">
+        <SectionHeading title={content.projects.title} description={content.projects.description} />
+        <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {content.projects.list.map((project) => (
+            <article key={project.name} className="flex flex-col">
+              <img src={project.image} alt={project.name} loading="lazy"
+                className="mb-4 aspect-video w-full rounded-lg border object-cover" />
+              <h3 className="mb-1 text-xl font-semibold">{project.name}</h3>
+              <p className="mb-2 text-muted-foreground">{project.description}</p>
+              <p className="mb-3 text-sm text-muted-foreground">{project.technologies.join(", ")}</p>
+              <a href={project.link} target="_blank" rel="noopener noreferrer"
+                aria-label={`${content.buttons.viewProject}: ${project.name}`}
+                className="mt-auto self-start font-semibold text-primary underline underline-offset-4">
+                {content.buttons.viewProject}
+              </a>
+            </article>
           ))}
         </div>
       </div>

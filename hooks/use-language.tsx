@@ -9,39 +9,34 @@ type Content = typeof data.en
 interface LanguageContextType {
   language: Language
   setLanguage: (lang: Language) => void
-  content: Content | null
+  content: Content
 }
 
 const LanguageContext = createContext<LanguageContextType>({
   language: "en",
   setLanguage: () => {},
-  content: null,
+  content: data.es,
 })
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en")
-  const [content, setContent] = useState<Content | null>(null)
+  // Spanish is the default so the exported HTML already includes the text
+  const [language, setLang] = useState<Language>("es")
+  const content = data[language] as Content
 
   useEffect(() => {
-    // Check for stored language preference
-    const storedLanguage = localStorage.getItem("language") as Language | null
-    if (storedLanguage) {
-      setLanguage(storedLanguage)
-    } else {
-      // Get browser language
-      const browserLanguage = navigator.language.split('-')[0]
-      if (browserLanguage === "es") {
-        setLanguage("es")
-      }
-    }
+    const stored = localStorage.getItem("language")
+    if (stored === "es" || stored === "en") setLang(stored)
+    else if (navigator.language.split("-")[0] !== "es") setLang("en")
   }, [])
 
   useEffect(() => {
-    if (language) {
-      localStorage.setItem("language", language)
-      setContent(data[language] as Content)
-    }
+    document.documentElement.lang = language
   }, [language])
+
+  const setLanguage = (lang: Language) => {
+    localStorage.setItem("language", lang)
+    setLang(lang)
+  }
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, content }}>

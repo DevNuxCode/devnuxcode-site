@@ -4,18 +4,98 @@
       "home": "Inicio",
       "products": "Productos",
       "technologies": "Tecnologías",
+      "developments": "Desarrollos",
       "projects": "Proyectos",
       "clients": "Clientes",
       "contact": "Contacto"
     },
     "hero": {
-      "title": "Desarrollo de soluciones digitales para emprendedores",
-      "subtitle": "Transformamos ideas en aplicaciones web elegantes y funcionales",
-      "cta": "Contáctanos"
+      "title": "Su IA Partner para que el negocio fluya",
+      "subtitle": "Creamos soluciones informáticas a medida y elegimos las tecnologías según lo que cada cliente necesita. Nos adaptamos al flujo natural de su negocio para que crezca.",
+      "cta": "Contáctanos",
+      "secondary": "Ver desarrollos",
+      "flowTitle": "¿Cómo fluye su negocio?",
+      "flows": [
+        {
+          "name": "Tienda",
+          "steps": [
+            {
+              "title": "El cliente consulta",
+              "tool": "WhatsApp Business"
+            },
+            {
+              "title": "Elige en el catálogo",
+              "tool": "Tienda en línea"
+            },
+            {
+              "title": "Paga su pedido",
+              "tool": "Pasarela de pago"
+            },
+            {
+              "title": "Recibe el despacho",
+              "tool": "Seguimiento de courier"
+            },
+            {
+              "title": "Usted revisa las ventas",
+              "tool": "Dashboard"
+            }
+          ]
+        },
+        {
+          "name": "Reservas",
+          "steps": [
+            {
+              "title": "El cliente escribe",
+              "tool": "Chatbot con IA"
+            },
+            {
+              "title": "Elige una hora",
+              "tool": "Sistema de reservas"
+            },
+            {
+              "title": "Queda agendado",
+              "tool": "Google Calendar"
+            },
+            {
+              "title": "Recibe la confirmación",
+              "tool": "Correo y WhatsApp"
+            },
+            {
+              "title": "Usted le da seguimiento",
+              "tool": "CRM"
+            }
+          ]
+        },
+        {
+          "name": "Empresa",
+          "steps": [
+            {
+              "title": "Entra una solicitud",
+              "tool": "Formulario web"
+            },
+            {
+              "title": "Llega a quien corresponde",
+              "tool": "Roles y permisos"
+            },
+            {
+              "title": "Se actualiza el inventario",
+              "tool": "Base de datos"
+            },
+            {
+              "title": "La tarea repetitiva corre sola",
+              "tool": "Automatización e IA"
+            },
+            {
+              "title": "Gerencia decide con datos",
+              "tool": "Reportes a medida"
+            }
+          ]
+        }
+      ]
     },
     "products": {
       "title": "Nuestros Planes",
-      "description": "Ofrecemos soluciones adaptadas a tus necesidades, pago de suscripciones anual",
+      "description": "Ofrecemos soluciones adaptadas a sus necesidades, pago de suscripciones anual",
       "plans": [
         {
           "id": "plan1",
@@ -37,28 +117,28 @@
             "Respaldos automáticos",
             "Soporte técnico 24/7"
           ],
-          "price": "$39.990" 
+          "price": "$39.990"
         },
         {
           "id": "plan2",
           "name": "Plan Bussiness",
           "description": "Pensado para empresas que buscan captar más clientes, mejorar su presencia digital y mantener su sitio siempre actualizado.",
           "features": [
-          "Hasta 20 páginas o secciones",
-          "Blog o sección de noticias",
-          "Panel de administración para editar contenido",
-          "SEO avanzado",
-          "Optimización avanzada de rendimiento",
-          "Formularios personalizados",
-          "Google Maps integrado",
-          "Google Analytics y Search Console",
-          "Galerías de imágenes y videos",
-          "Calendario o sistema de reservas básico",
-          "Formularios enviados por correo y WhatsApp",
-          "Respaldos diarios",
-          "Mejoras continuas y actualizaciones",
-          "Soporte prioritario 24/7"
-        ],
+            "Hasta 20 páginas o secciones",
+            "Blog o sección de noticias",
+            "Panel de administración para editar contenido",
+            "SEO avanzado",
+            "Optimización avanzada de rendimiento",
+            "Formularios personalizados",
+            "Google Maps integrado",
+            "Google Analytics y Search Console",
+            "Galerías de imágenes y videos",
+            "Calendario o sistema de reservas básico",
+            "Formularios enviados por correo y WhatsApp",
+            "Respaldos diarios",
+            "Mejoras continuas y actualizaciones",
+            "Soporte prioritario 24/7"
+          ],
           "price": "$85.000"
         },
         {
@@ -98,15 +178,29 @@
       "categories": [
         {
           "name": "Frontend",
-          "techs": ["React", "Next.js", "Tailwind CSS", "TypeScript"]
+          "techs": [
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "TypeScript"
+          ]
         },
         {
           "name": "Backend",
-          "techs": ["Node.js", "Express", "Python", "Django"]
+          "techs": [
+            "Node.js",
+            "Express",
+            "Python",
+            "Django"
+          ]
         },
         {
           "name": "Bases de datos",
-          "techs": ["MongoDB", "PostgreSQL", "Firebase"]
+          "techs": [
+            "MongoDB",
+            "PostgreSQL",
+            "Firebase"
+          ]
         }
       ]
     },
@@ -117,42 +211,66 @@
         {
           "name": "Web Vtuber",
           "description": "Tienda online completa con pasarela de pagos",
-          "technologies": ["Nextjs", "Tailwind", "MySQL"],
+          "technologies": [
+            "Nextjs",
+            "Tailwind",
+            "MySQL"
+          ],
           "image": "/lrg.jpg",
           "link": "https://republicagamer.vercel.app/"
         },
         {
           "name": "App citas via Whatsapp",
           "description": "Sistema de gestión interna para startup",
-          "technologies": ["Nextjs", "Tailwind", "WhatsApp"],
+          "technologies": [
+            "Nextjs",
+            "Tailwind",
+            "WhatsApp"
+          ],
           "image": "/dileivi.jpg",
           "link": "https://dileivi.vercel.app/"
         },
         {
           "name": "Aplicación para venta de productos",
           "description": "App de E-Commerce para venta de catalogo de productos",
-          "technologies": ["Nextjs", "Tiktok", "Vlog"],
+          "technologies": [
+            "Nextjs",
+            "Tiktok",
+            "Vlog"
+          ],
           "image": "/asuka.jpg",
           "link": "https://asuka.cl"
         },
         {
           "name": "Plataforma corporativa Universitaria",
           "description": "Sistema LMS para cursos online",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/dri.jpg",
           "link": "https://rrii.med.uchile.cl/web/"
         },
         {
           "name": "Plataforma corporativa Municipal",
           "description": "Sistema LMS para cursos online",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/canete.jpg",
           "link": "https://www.xn--caeteturistico-rnb.cl/"
         },
         {
           "name": "Plataforma Productos digitales",
           "description": "Sistema LMS para cursos online",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/understudios.jpg",
           "link": "https://understudios.vercel.app/"
         }
@@ -190,8 +308,14 @@
         "phone": "Número de contacto",
         "email": "Correo electrónico",
         "plan": "Plan de interés",
-        "planOptions": ["Seleccione un plan", "Plan Básico", "Plan Profesional"],
-        "submit": "Enviar mensaje"
+        "planOptions": [
+          "Seleccione un plan",
+          "Plan Básico",
+          "Plan Profesional"
+        ],
+        "submit": "Enviar mensaje",
+        "error": "Complete todos los campos",
+        "success": "Abrimos WhatsApp para enviar su mensaje"
       },
       "info": {
         "address": "Calle Principal #123, Ciudad",
@@ -217,7 +341,40 @@
     "buttons": {
       "backToTop": "Volver arriba",
       "readMore": "Leer más",
-      "viewProject": "Ver proyecto"
+      "viewProject": "Ver proyecto",
+      "visit": "Visitar",
+      "help": "Centro de ayuda"
+    },
+    "developments": {
+      "title": "Nuestros desarrollos",
+      "description": "Software propio, creado y operado por DevNuxCode.",
+      "list": [
+        {
+          "name": "ModulApp Studio",
+          "description": "CRM con editor visual para crear páginas web con módulos prefabricados. Ideal para diseñadores web.",
+          "link": "https://www.modulappstudio.online",
+          "helpLink": "https://helper.modulappstudio.online",
+          "tags": [
+            "Editor visual",
+            "Catálogo",
+            "Pedidos",
+            "Clientes",
+            "Chatbot con IA",
+            "Reservas"
+          ]
+        },
+        {
+          "name": "ModulApp Marketplace",
+          "description": "Listado de empresas y pymes donde encontrar negocios, productos y servicios en Chile, y publicar los suyos.",
+          "link": "https://marketplace.modulappstudio.online",
+          "tags": [
+            "Empresas",
+            "Pymes",
+            "Productos",
+            "Servicios"
+          ]
+        }
+      ]
     }
   },
   "en": {
@@ -225,14 +382,94 @@
       "home": "Home",
       "products": "Plans",
       "technologies": "Technologies",
+      "developments": "Products",
       "projects": "Projects",
       "clients": "Clients",
       "contact": "Contact"
     },
     "hero": {
-      "title": "Cloud Software & Web Development Solutions for Entrepreneurs",
-      "subtitle": "We transform ideas into elegant, scalable, and high-performance digital solutions.",
-      "cta": "Contact Us"
+      "title": "Your AI Partner for a business that flows",
+      "subtitle": "We build custom software and choose the technology each client actually needs. We adapt to the natural flow of your business so it can grow.",
+      "cta": "Contact Us",
+      "secondary": "See our products",
+      "flowTitle": "How does your business flow?",
+      "flows": [
+        {
+          "name": "Store",
+          "steps": [
+            {
+              "title": "A customer asks",
+              "tool": "WhatsApp Business"
+            },
+            {
+              "title": "Picks from the catalog",
+              "tool": "Online store"
+            },
+            {
+              "title": "Pays the order",
+              "tool": "Payment gateway"
+            },
+            {
+              "title": "Gets the delivery",
+              "tool": "Courier tracking"
+            },
+            {
+              "title": "You review sales",
+              "tool": "Dashboard"
+            }
+          ]
+        },
+        {
+          "name": "Bookings",
+          "steps": [
+            {
+              "title": "A customer writes",
+              "tool": "AI chatbot"
+            },
+            {
+              "title": "Picks a time",
+              "tool": "Booking system"
+            },
+            {
+              "title": "It gets scheduled",
+              "tool": "Google Calendar"
+            },
+            {
+              "title": "Receives confirmation",
+              "tool": "Email and WhatsApp"
+            },
+            {
+              "title": "You follow up",
+              "tool": "CRM"
+            }
+          ]
+        },
+        {
+          "name": "Company",
+          "steps": [
+            {
+              "title": "A request comes in",
+              "tool": "Web form"
+            },
+            {
+              "title": "Reaches the right person",
+              "tool": "Roles and permissions"
+            },
+            {
+              "title": "Inventory updates",
+              "tool": "Database"
+            },
+            {
+              "title": "Repetitive work runs itself",
+              "tool": "Automation and AI"
+            },
+            {
+              "title": "Management decides with data",
+              "tool": "Custom reports"
+            }
+          ]
+        }
+      ]
     },
     "products": {
       "title": "Our Plans",
@@ -319,15 +556,29 @@
       "categories": [
         {
           "name": "Frontend",
-          "techs": ["React", "Next.js", "Tailwind CSS", "TypeScript"]
+          "techs": [
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "TypeScript"
+          ]
         },
         {
           "name": "Backend",
-          "techs": ["Node.js", "Express", "Python", "Django"]
+          "techs": [
+            "Node.js",
+            "Express",
+            "Python",
+            "Django"
+          ]
         },
         {
           "name": "Databases",
-          "techs": ["MongoDB", "PostgreSQL", "Firebase"]
+          "techs": [
+            "MongoDB",
+            "PostgreSQL",
+            "Firebase"
+          ]
         }
       ]
     },
@@ -338,42 +589,66 @@
         {
           "name": "VTuber Website",
           "description": "Complete online store with payment gateway.",
-          "technologies": ["Next.js", "Tailwind", "MySQL"],
+          "technologies": [
+            "Next.js",
+            "Tailwind",
+            "MySQL"
+          ],
           "image": "/lrg.jpg",
           "link": "https://republicagamer.vercel.app/"
         },
         {
           "name": "WhatsApp Appointment App",
           "description": "Appointment booking platform integrated with WhatsApp.",
-          "technologies": ["Next.js", "Tailwind", "WhatsApp"],
+          "technologies": [
+            "Next.js",
+            "Tailwind",
+            "WhatsApp"
+          ],
           "image": "/dileivi.jpg",
           "link": "https://dileivi.vercel.app/"
         },
         {
           "name": "Product Sales Platform",
           "description": "E-commerce application for online product catalogs.",
-          "technologies": ["Next.js", "TikTok", "Vlog"],
+          "technologies": [
+            "Next.js",
+            "TikTok",
+            "Vlog"
+          ],
           "image": "/asuka.jpg",
           "link": "https://asuka.cl"
         },
         {
           "name": "Corporate Platform",
           "description": "Learning Management System (LMS) for online courses.",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/dri.jpg",
           "link": "https://rrii.med.uchile.cl/web/"
         },
         {
           "name": "Tourism Platform",
           "description": "Corporate tourism website.",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/canete.jpg",
           "link": "https://www.xn--caeteturistico-rnb.cl/"
         },
         {
           "name": "Digital Products Platform",
           "description": "Platform for selling digital products and services.",
-          "technologies": ["Next.js", "MongoDB", "AWS"],
+          "technologies": [
+            "Next.js",
+            "MongoDB",
+            "AWS"
+          ],
           "image": "/understudios.jpg",
           "link": "https://understudios.vercel.app/"
         }
@@ -417,7 +692,9 @@
           "Business Plan",
           "Enterprise Plan"
         ],
-        "submit": "Send Message"
+        "submit": "Send Message",
+        "error": "Please fill in all fields",
+        "success": "We opened WhatsApp so you can send your message"
       },
       "info": {
         "address": "Main Street #123, City",
@@ -443,8 +720,40 @@
     "buttons": {
       "backToTop": "Back to Top",
       "readMore": "Read More",
-      "viewProject": "View Project"
+      "viewProject": "View Project",
+      "visit": "Visit",
+      "help": "Help center"
+    },
+    "developments": {
+      "title": "Our products",
+      "description": "Software built and run by DevNuxCode.",
+      "list": [
+        {
+          "name": "ModulApp Studio",
+          "description": "A CRM with a visual editor for building websites from ready-made modules. Ideal for web designers.",
+          "link": "https://www.modulappstudio.online",
+          "helpLink": "https://helper.modulappstudio.online",
+          "tags": [
+            "Visual editor",
+            "Catalog",
+            "Orders",
+            "Customers",
+            "AI chatbot",
+            "Bookings"
+          ]
+        },
+        {
+          "name": "ModulApp Marketplace",
+          "description": "A directory of companies and small businesses in Chile: find products and services, or publish your own.",
+          "link": "https://marketplace.modulappstudio.online",
+          "tags": [
+            "Companies",
+            "Small businesses",
+            "Products",
+            "Services"
+          ]
+        }
+      ]
     }
   }
-
 }

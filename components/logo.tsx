@@ -15,8 +15,8 @@ export function Logo({ className }: LogoProps) {
         className="text-primary" 
         strokeWidth={2.5}
       />
-      <span className="font-bold text-xl">
-        Dev<span className="text-blue-500">Nux</span>Code
+      <span className="font-display font-bold text-xl">
+        Dev<span className="text-primary">Nux</span>Code
       </span>
     </div>
   )
